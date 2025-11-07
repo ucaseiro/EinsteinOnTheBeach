@@ -1,0 +1,361 @@
+@media (min-width : 667px){
+/* Reset de base pour les liens */
+a {
+  text-decoration: none;
+  color: white !important;
+}
+
+a:hover {
+  color: grey;
+  transform: scale(1.05);
+  
+}
+
+a.active {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* Header général */
+header {
+  /* background: linear-gradient(180deg, rgba(0, 0, 0, 1) 10%, rgba(0, 0, 0, 0) 100%); */
+  padding: 3vw 3vw;
+  font-family: itc-avant-garde-gothic-pro, sans-serif;
+font-weight: 300;
+font-style: normal;
+font-size: 1vw;
+  position:fixed;
+  z-index: 10;
+  width: 100vw;
+  
+}
+body{
+  background-color: black;
+}
+
+header a{ 
+  display: flex;       /* Correction : permet un meilleur alignement */
+  align-items: center;        /* Centre verticalement le texte */
+  justify-content: center;    /* Centre horizontalement */
+  
+  text-decoration: none;       /* Pour éviter soulignement par défaut */
+  color: inherit;              /* Assure la couleur du texte */
+  transition: all 0.5s ease;
+  z-index: 100;
+  /* -webkit-animation: start-back 1s cubic-bezier(0.45, 0, 0.55, 1) 4s forwards;
+  animation: start-back 1s cubic-bezier(0.45, 0, 0.55, 1) 4s forwards; */
+}
+
+/* Navigation */
+header nav {
+  display: flex;                                                                 
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* Liens à droite (Gallery + Projet) */
+.nav-right {
+  display: flex;
+  gap: 20px;
+  
+}
+
+.accueil-page{
+  background-color: black;
+  height: 100vh;
+ position: fixed;
+ z-index: 1;
+}
+
+.bio-page{
+  background-color: black;
+  height: 205vh;
+ position: absolute;
+ top: 100vh;
+ width: 100vw;
+ z-index: 1;
+ padding-left: 10%;
+ padding-right: 10%;
+ padding-top: 15vh;
+ font-family: itc-avant-garde-gothic-pro, sans-serif;
+}
+
+
+
+.lucinda{
+  position: relative;
+  top: 0%;
+  height: 20%;
+  width: 80%;
+  display: inline-flex;
+  margin-bottom: 10%;
+}
+
+#lucinda-photo img{
+  height: 100%;
+  flex: 1;
+}
+
+#lucinda-bio{
+  color: white;
+  flex: 2;
+  font-size: 1vw;
+}
+
+.robert{
+  position: relative;
+  top: 0%;
+  height: 20%;
+  display: inline-flex;
+  width: 80%;
+    margin-bottom: 10%;
+}
+
+#robert-photo img{
+  height: 100%;
+  flex: 1;
+}
+
+
+
+#robert-bio{
+  color: white;
+  flex: 2;
+  font-size: 1vw;
+}
+
+.marina{
+  position: relative;
+  top: 0%;
+  height: 20%;
+  display: inline-flex;
+  width: 80%;
+    margin-bottom: 10%;
+}
+
+#marina-photo img{
+  height: 100%;
+  flex: 1;
+}
+
+#marina-bio{
+  color: white;
+  flex: 2;
+  font-size: 1vw;
+}
+
+.philip{
+  position: relative;
+  top: 0%;
+  height: 20%;
+  display: inline-flex;
+  width: 80%;
+    margin-bottom: 10%;
+}
+
+#philip-photo img{
+  height: 100%;
+  flex: 1;
+}
+
+#philip-bio{
+  color: white;
+  flex: 2;
+  font-size: 1vw;
+}
+
+@-webkit-keyframes start-back {
+  from { filter: brightness(0%); }
+  to   { filter: brightness(100%); }
+}
+@keyframes start-back {
+  from { filter: brightness(0%); }
+  to   { filter: brightness(100%); }
+}
+
+.latest-project video{
+  object-fit: cover;
+  display: block;
+  height: 100vh;
+  width: 100vw;
+  z-index: 1;
+
+  /* initial state */
+filter: brightness(0%);
+
+  /* animation */
+  -webkit-animation: start-back 1s cubic-bezier(0.45, 0, 0.55, 1) 2s forwards;
+  animation: start-back 1s cubic-bezier(0.45, 0, 0.55, 1) 2s forwards;
+
+}
+
+@keyframes eotb {
+  0%{
+    opacity : 0;
+
+  }
+
+
+   100%{
+    opacity: 1;
+   }
+    
+   
+}
+
+
+.eotb{
+  font-family: cofo-raffine, sans-serif;
+font-weight: 500;
+font-style: normal;
+position: absolute;
+font-size: 12vw;
+top: 50vh;
+left: 0vw;
+transform: translate(2%, -50%);
+color: white;
+z-index: 10;
+opacity : 1;
+animation: eotb 2.5s cubic-bezier(0.45, 0, 0.55, 1) 0s forwards;
+}
+
+
+
+.latest-project {
+  top:0vw;
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+/* --- SECTION 3 : Collaboration (chorégraphie) --- */
+.collab-page {
+  background-color: black;
+  position: relative; /* pas absolute, sinon elle chevauche les autres */
+  width: 100vw;
+  z-index: 1;
+  display: flex;
+  top: 335vh;
+  flex-direction: column; /* vidéo au-dessus, texte en dessous */
+}
+
+/* --- VIDEO --- */
+.collab-page video {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover; /* couvre toute la surface sans déformation */
+  z-index: 1;
+}
+
+/* --- TEXTE --- */
+.collab-text {
+  position: relative;
+  z-index: 2;
+  color: white;
+  background-color: black; /* contraste avec la vidéo */
+  padding: 10vh 10vw; /* marges internes */
+}
+
+.collab-title {
+  font-family: cofo-raffine, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 4vw;
+  margin-bottom: 2vh;
+  text-align: center;
+}
+
+.collab-para {
+  font-family: itc-avant-garde-gothic-pro, sans-serif;
+  font-weight: 300;
+  font-size: 1.2vw;
+  line-height: 1.6em;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+
+/* --- SECTION 4 : Travaux (Their Masterpieces) --- */
+.work-page {
+  background-color: black;
+  position: absolute;
+  top: 505vh; /* se place après la collab */
+  width: 100vw;
+  z-index: 1;
+  overflow: hidden;
+  margin-bottom: 10vh;
+}
+
+.work-title {
+  font-family: cofo-raffine, sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 6vw;
+  color: white;
+  text-align: left;
+  padding: 10vh 10vw 5vh 10vw; /* marges hautes et latérales */
+  z-index: 10;
+  text-align: center;
+  
+}
+
+/* --- VIDEO --- */
+.work-page video {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  z-index: 3;
+  opacity: 1;
+}
+
+/* --- SECTION 5 : Philosophie (Awards/Philo) --- */
+.awards-page {
+  background-color: black;
+  position: relative; /* plus sûr pour stacking des sections */
+  width: 100%;
+  box-sizing: border-box; /* inclut padding dans la largeur */
+  z-index: 1;
+  color: white;
+  padding: 10vh 10vw; /* haut/bas = 10vh, gauche/droite = 10vw */
+  font-family: itc-avant-garde-gothic-pro, sans-serif;
+  font-weight: 300;
+  font-style: normal;
+  top: 480vh;
+}
+
+.awards-page p, .philo-title, .awards-title {
+  max-width:80vw; /* ou ce que tu veux */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.philo-title {
+  font-family: cofo-raffine, sans-serif;
+  font-weight: 500;
+  font-size: 4vw;
+  margin-bottom: 5vh;
+  text-align: center;
+}
+
+.awards-page p {
+  font-size: 1vw;
+  line-height: 1.6;
+  opacity: 0.8;
+  margin-bottom: 3vh;
+}
+.awards-title {
+  margin-top: 25vh;
+  font-family: cofo-raffine, sans-serif;
+  font-weight: 500;
+  font-size: 4vw;
+  margin-bottom: 5vh;
+  text-align: center;
+}
+
+}
+
